@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Web Genisis</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 40px;
+      background: #f9f9f9;
+      color: #333;
+    }
+    h1 {
+      text-align: center;
+      color: #0f0220;
+    }
+    .contact-box {
+      max-width: 600px;
+      margin: 30px auto;
+      background: #fff;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+    .contact-box h2 {
+      color: #2a0f6d;
+      margin-bottom: 15px;
+    }
+    .info p {
+      margin: 8px 0;
+    }
+    form {
+      margin-top: 20px;
+    }
+    input, textarea, select {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+    button {
+      background: #2a0f6d;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 15px;
+    }
+    button:hover {
+      background: #1a084d;
+    }
+    .back-link {
+      display: block;
+      margin-top: 30px;
+      text-align: center;
+      font-size: 16px;
+      color: #2a0f6d;
+      text-decoration: none;
+    }
+    .back-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      background-color: #0f0220;
+      color: #fff;
+    }
+    .navbar .logo {
+      font-size: 20px;
+      font-weight: bold;
+    }
+    .navbar ul {
+      display: flex;
+      list-style: none;
+      gap: 25px;
+      margin: 0;
+      padding: 0;
+    }
+    .navbar ul li a {
+      text-decoration: none;
+      color: #fff;
+      font-size: 14px;
+    }
+
+    /* Focus Styling for Form Fields */
+    input:focus, textarea:focus, select:focus {
+      border-color: #2a0f6d;  /* Focus border color */
+      outline: none;
+    }
+
+    /* Placeholder Styling */
+    ::placeholder {
+      color: #b2b2b2;  /* Lighter gray placeholder */
+      font-style: italic;
+    }
+
+    /* Styling for Thank You Message */
+    .thank-you-message {
+      display: none;  /* Hidden by default */
+      background: #f0f8ff;
+      padding: 20px;
+      border-radius: 8px;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      margin-top: 20px;
+    }
+    .thank-you-message h3 {
+      color: #2a0f6d;
+    }
+
+    /* Form Section Styling */
+    .contact-box {
+      background: linear-gradient(135deg, #f9f9f9 0%, #e0e0e0 100%);
+    }
+  </style>
+</head>
+<body>
+  <div class="navbar">
+    <div class="logo">Web Genisis</div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="service.html">Services</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="team.html">Team</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+
+  <h1>Contact Us</h1>
+  
+  <div class="contact-box">
+    <h2>Get in Touch</h2>
+    <div class="info">
+      <p><strong>Email:</strong> info@webgenisis.com</p>
+      <p><strong>Phone:</strong> +91-9876543210</p>
+      <p><strong>Address:</strong> Web Genisis HQ, New Delhi, India</p>
+    </div>
+
+    <!-- Contact Form -->
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <input type="tel" placeholder="Your Phone Number" required>
+      <input type="text" placeholder="Your Address" required>
+      <input type="text" placeholder="Your City" required>
+      
+      <!-- Service Type Dropdown -->
+      <label for="service">Service Type:</label>
+      <select id="service" name="service">
+        <option value="Frontend">Frontend Development</option>
+        <option value="Backend">Backend Development</option>
+        <option value="Fullstack">Full Stack Solutions</option>
+        <option value="Database">Database Management</option>
+        <option value="Company Software Management">Company Software Management</option></option>
+      </select>
+
+      <!-- New Fields: Budget and Deadline -->
+      <input type="number" placeholder="Your Budget (in INR)" required>
+      <input type="date" placeholder="Project Deadline" required>
+
+      <!-- Message Section -->
+      <textarea rows="5" placeholder="Describe your project or message..." required></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+
+    <!-- Thank You Message (Hidden by default) -->
+    <div class="thank-you-message">
+      <h3>Thank you for reaching out!</h3>
+      <p>We'll get back to you soon.</p>
+    </div>
+
+  </div>
+</body>
+</html>
